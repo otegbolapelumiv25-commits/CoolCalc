@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="NumBtn" parent="Widget.Material3.Button.TonalButton">
+        <item name="android:layout_margin">4dp</item>
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetBottom">0dp</item>
+        <item name="android:minHeight">56dp</item>
+        <item name="android:textSize">22sp</item>
+        <item name="android:fontFamily">monospace</item>
+        <item name="backgroundTint">#2A2A4E</item>
+        <item name="android:textColor">#FFFFFF</item>
+    </style>
+
+    <style name="OpBtn" parent="Widget.Material3.Button">
+        <item name="android:layout_margin">4dp</item>
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetBottom">0dp</item>
+        <item name="android:minHeight">56dp</item>
+        <item name="android:textSize">22sp</item>
+        <item name="android:fontFamily">monospace</item>
+        <item name="backgroundTint">#FF6B00</item>
+        <item name="android:textColor">#FFFFFF</item>
+    </style>
+
+    <style name="FuncBtn" parent="Widget.Material3.Button.TonalButton">
+        <item name="android:layout_margin">4dp</item>
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetBottom">0dp</item>
+        <item name="android:minHeight">56dp</item>
+        <item name="android:textSize">18sp</item>
+        <item name="android:fontFamily">monospace</item>
+        <item name="backgroundTint">#3A3A5E</item>
+        <item name="android:textColor">#FFFFFF</item>
+    </style>
+
+    <style name="EqBtn" parent="OpBtn">
+        <item name="backgroundTint">#FF6B00</item>
+    </style>
+</resources>

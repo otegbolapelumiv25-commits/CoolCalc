@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#1A1A2E"
+    android:padding="8dp"
+    android:fitsSystemWindows="true">
+
+    <!-- Header Section -->
+    <RelativeLayout
+        android:id="@+id/sciHeader"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:paddingTop="12dp"
+        android:paddingStart="12dp"
+        android:paddingEnd="12dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="CoolCalc Scientific"
+            android:textSize="18sp"
+            android:textColor="#FF6B00"
+            android:fontFamily="monospace"
+            android:textStyle="bold"
+            android:layout_alignParentStart="true"
+            android:layout_centerVertical="true"/>
+
+        <Button
+            android:id="@+id/btnBack"
+            style="@style/FuncBtn"
+            android:layout_width="wrap_content"
+            android:layout_height="36dp"
+            android:text="BASIC"
+            android:textSize="11sp"
+            android:layout_alignParentEnd="true"
+            android:layout_centerVertical="true"
+            android:minHeight="0dp"
+            android:minWidth="0dp"
+            android:paddingStart="12dp"
+            android:paddingEnd="12dp"/>
+    </RelativeLayout>
+
+    <!-- Display Section -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="2"
+        android:orientation="vertical"
+        android:gravity="bottom"
+        android:padding="16dp">
+
+        <TextView
+            android:id="@+id/tvSciExpression"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text=""
+            android:textSize="20sp"
+            android:textColor="#888AAA"
+            android:fontFamily="monospace"
+            android:gravity="end"
+            android:maxLines="2"
+            android:ellipsize="start"
+            android:paddingBottom="4dp"/>
+
+        <TextView
+            android:id="@+id/tvSciDisplay"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="0"
+            android:textSize="44sp"
+            android:textColor="#FFFFFF"
+            android:fontFamily="monospace"
+            android:gravity="end"
+            android:maxLines="1"
+            android:ellipsize="start"/>
+    </LinearLayout>
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:background="#2A2A4E"
+        android:layout_marginBottom="8dp"/>
+
+    <!-- 5x7 Button Grid -->
+    <GridLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="6"
+        android:columnCount="5"
+        android:rowCount="7"
+        android:useDefaultMargins="false">
+
+        <!-- Row 1: Advanced Functions -->
+        <Button android:id="@+id/btnSin"   style="@style/FuncBtn" android:text="sin" android:layout_width="0dp" android:layout_columnWeight="1" android:layout_rowWeight="1" android:textSize="14sp"/>
+        <Button android:id="@+id/btnCos"   style="@style/FuncBtn" android:text="cos" android:layout_width="0dp" android:layout_columnWeight="1" android:layout_rowWeight="1" android:textSize="14sp"/>
+        <Button android:id="@+id/btnTan"   style="@style/FuncBtn" android:text="tan" android:layout_width="0dp" android:layout_columnWeight="1" android:layout_rowWeight="1" android:textSize="14sp"/>
+        <Button android:id="@+id/btnLog"   style="@style/FuncBtn" android:text="log" android:layout_width="0dp" android:layout_columnWeight="1" android:layout_rowWeight="1" android:textSize="14sp"/>
+        <Button android:id="@+id/btnLn"    style="@style/FuncBtn" android:text="ln"  android:layout_width="0dp" android:layout_columnWeight="1" android:layout_rowWeight="1" android:textSize="14sp"/>
+
+        <!-- Row 2: Powers and Parentheses -->
+        <Button android:id="@+id/btnSqrt"  style="@style/FuncBtn" android:text="√"   android:layout_width="0dp" android:layout_columnWeight="1" android:layout_rowWeight="1"/>
+        <Button android:id="@+id/btnPow"   style="@style/FuncBtn" android:text="xʸ"  android:layout_width="0dp" android:layout_columnWeight="1" android:layout_rowWeight="1"/>
+        <Button android:id="@+id/btnFact"  style="@style/FuncBtn" android:text="x!"  android:layout_width="0dp" android:layout_columnWeight="1" android:layout_rowWeight="1"/>
+        <Button android:id="@+id/btnOpenP" style="@style/FuncBtn" android:text="("   android:layout_width="0dp" android:layout_columnWeight="1" android:layout_rowWeight="1"/>
+        <Button android:id="@+id/btnCloseP" style="@style/FuncBtn" android:text=")"   android:layout_width="0dp" android:layout_columnWeight="1" android:layout_rowWeight="1"/>
+
+        <!-- Row 3: Constants and Modes -->
+        <Button android:id="@+id/btnPi"    style="@style/FuncBtn" android:text="π"   android:layout_width="0dp" android:layout_columnWeight="1" android:layout_rowWeight="1"/>
+        <Button android:id="@+id/btnE"     style="@style/FuncBtn" android:text="e"   android:layout_width="0dp" android:layout_columnWeight="1" android:layout_rowWeight="1"/>
+        <Button android:id="@+id/btnInv"   style="@style/FuncBtn" android:text="1/x" android:layout_width="0dp" android:layout_columnWeight="1" android:layout_rowWeight="1" android:textSize="12sp"/>
+        <Button android:id="@+id/btnRad"   style="@style/FuncBtn" android:text="Rad" android:layout_width="0dp" android:layout_columnWeight="1" android:layout_rowWeight="1" android:textSize="12sp"/>
+        <Button android:id="@+id/btnDeg"   style="@style/FuncBtn" android:text="Deg" android:layout_width="0dp" android:layout_columnWeight="1" android:layout_rowWeight="1" android:textSize="12sp"/>
+
+        <!-- Row 4: Numbers 7,8,9 + Clear -->
+        <Button android:id="@+id/btnSci7"    style="@style/NumBtn"  android:text="7"   android:layout_width="0dp" android:layout_columnWeight="1" android:layout_rowWeight="1"/>
+        <Button android:id="@+id/btnSci8"    style="@style/NumBtn"  android:text="8"   android:layout_width="0dp" android:layout_columnWeight="1" android:layout_rowWeight="1"/>
+        <Button android:id="@+id/btnSci9"    style="@style/NumBtn"  android:text="9"   android:layout_width="0dp" android:layout_columnWeight="1" android:layout_rowWeight="1"/>
+        <Button android:id="@+id/btnSciAC"   style="@style/OpBtn"   android:text="AC"  android:layout_width="0dp" android:layout_columnWeight="1" android:layout_rowWeight="1" android:backgroundTint="#FF3D00"/>
+        <Button android:id="@+id/btnSciDel"  style="@style/OpBtn"   android:text="⌫"  android:layout_width="0dp" android:layout_columnWeight="1" android:layout_rowWeight="1"/>
+
+        <!-- Row 5: Numbers 4,5,6 + Operators -->
+        <Button android:id="@+id/btnSci4"    style="@style/NumBtn"  android:text="4"   android:layout_width="0dp" android:layout_columnWeight="1" android:layout_rowWeight="1"/>
+        <Button android:id="@+id/btnSci5"    style="@style/NumBtn"  android:text="5"   android:layout_width="0dp" android:layout_columnWeight="1" android:layout_rowWeight="1"/>
+        <Button android:id="@+id/btnSci6"    style="@style/NumBtn"  android:text="6"   android:layout_width="0dp" android:layout_columnWeight="1" android:layout_rowWeight="1"/>
+        <Button android:id="@+id/btnSciMul"  style="@style/OpBtn"   android:text="×"   android:layout_width="0dp" android:layout_columnWeight="1" android:layout_rowWeight="1"/>
+        <Button android:id="@+id/btnSciDiv"  style="@style/OpBtn"   android:text="÷"   android:layout_width="0dp" android:layout_columnWeight="1" android:layout_rowWeight="1"/>
+
+        <!-- Row 6: Numbers 1,2,3 + Operators -->
+        <Button android:id="@+id/btnSci1"    style="@style/NumBtn"  android:text="1"   android:layout_width="0dp" android:layout_columnWeight="1" android:layout_rowWeight="1"/>
+        <Button android:id="@+id/btnSci2"    style="@style/NumBtn"  android:text="2"   android:layout_width="0dp" android:layout_columnWeight="1" android:layout_rowWeight="1"/>
+        <Button android:id="@+id/btnSci3"    style="@style/NumBtn"  android:text="3"   android:layout_width="0dp" android:layout_columnWeight="1" android:layout_rowWeight="1"/>
+        <Button android:id="@+id/btnSciAdd"  style="@style/OpBtn"   android:text="+"   android:layout_width="0dp" android:layout_columnWeight="1" android:layout_rowWeight="1"/>
+        <Button android:id="@+id/btnSciSub"  style="@style/OpBtn"   android:text="−"   android:layout_width="0dp" android:layout_columnWeight="1" android:layout_rowWeight="1"/>
+
+        <!-- Row 7: 0, Dot, Percent and Equals -->
+        <Button android:id="@+id/btnSci0"    style="@style/NumBtn"  android:text="0"   android:layout_width="0dp" android:layout_columnWeight="1" android:layout_rowWeight="1"/>
+        <Button android:id="@+id/btnSciDot"  style="@style/NumBtn"  android:text="."   android:layout_width="0dp" android:layout_columnWeight="1" android:layout_rowWeight="1"/>
+        <Button android:id="@+id/btnSciPerc" style="@style/NumBtn"  android:text="%"   android:layout_width="0dp" android:layout_columnWeight="1" android:layout_rowWeight="1"/>
+        <Button android:id="@+id/btnSciEq"   style="@style/EqBtn"   android:text="="   android:layout_width="0dp" android:layout_columnSpan="2" android:layout_columnWeight="2" android:layout_rowWeight="1"/>
+
+    </GridLayout>
+</LinearLayout>

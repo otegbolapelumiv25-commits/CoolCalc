@@ -1,0 +1,40 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Calculator Base/Body -->
+    <path
+        android:fillColor="@color/orange_main"
+        android:pathData="M25,20h58c2.76,0 5,2.24 5,5v58c0,2.76 -2.24,5 -5,5h-58c-2.76,0 -5,-2.24 -5,-5v-58c0,-2.76 2.24,-5 5,-5z" />
+
+    <!-- Display Screen -->
+    <path
+        android:fillColor="#111122"
+        android:pathData="M32,28h44v14h-44z" />
+
+    <!-- Equals Sign inside screen (optional, but looks cool) -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M64,32h8v2h-8z M64,36h8v2h-8z" />
+
+    <!-- Grid of Buttons -->
+    <!-- Row 1 -->
+    <path android:fillColor="#FFFFFF" android:pathData="M32,48h8v8h-8z" />
+    <path android:fillColor="#FFFFFF" android:pathData="M44,48h8v8h-8z" />
+    <path android:fillColor="#FFFFFF" android:pathData="M56,48h8v8h-8z" />
+    <path android:fillColor="#FFFFFF" android:pathData="M68,48h8v8h-8z" />
+
+    <!-- Row 2 -->
+    <path android:fillColor="#FFFFFF" android:pathData="M32,60h8v8h-8z" />
+    <path android:fillColor="#FFFFFF" android:pathData="M44,60h8v8h-8z" />
+    <path android:fillColor="#FFFFFF" android:pathData="M56,60h8v8h-8z" />
+    <path android:fillColor="#FFFFFF" android:pathData="M68,60h8v8h-8z" />
+
+    <!-- Row 3 -->
+    <path android:fillColor="#FFFFFF" android:pathData="M32,72h8v8h-8z" />
+    <path android:fillColor="#FFFFFF" android:pathData="M44,72h20v8h-20z" /> <!-- Wide Zero or similar -->
+    <path android:fillColor="#FFFFFF" android:pathData="M68,72h8v8h-8z" />
+
+</vector>
